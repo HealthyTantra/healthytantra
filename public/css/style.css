@@ -3038,3 +3038,10 @@ html.ht-banner-on {
     text-align: center;
   }
 }
+.home-faq { padding: 56px 0 40px; background: #fff; }
+.home-faq .section-head.center { margin-bottom: 28px; }
+.home-faq-grid { display: grid; gap: 14px; max-width: 860px; margin: 0 auto; }
+.home-faq-item { background: #f7f9fb; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px 20px; }
+.home-faq-item h3 { font-size: 18px; line-height: 1.3; margin: 0 0 8px; color: #22313f; }
+.home-faq-item p { margin: 0; color: #4b5563; line-height: 1.7; }
+.home-faq .more-link { color: var(--primary); font-weight: 600; text-decoration: none; }
