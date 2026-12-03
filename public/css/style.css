@@ -3569,3 +3569,11 @@ html.ht-banner-on {
   max-width: 22px;
   flex: 0 0 22px;
 }
+.founder-regards {
+  display: block;
+  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--primary);
+  margin-bottom: 2px;
+}
