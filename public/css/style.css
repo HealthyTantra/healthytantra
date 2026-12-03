@@ -3555,3 +3555,9 @@ html.ht-banner-on {
   line-height: 1.6;
   color: #22313f;
 }
+.trust-strip .trust-icon svg {
+  width: 22px;
+  height: 22px;
+  max-width: 22px;
+  flex: 0 0 22px;
+}
