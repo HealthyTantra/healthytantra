@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Mrs+Saint+Delafield&family=Alex+Brush&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Alex+Brush&display=swap');
 :root {
   --primary: #4C6E81;
   --bg: #F7F9FB;
@@ -3196,10 +3196,14 @@ html.ht-banner-on {
 .founder-sign { text-align: right; }
 .founder-name {
   display: block;
-  font-family: "Mrs Saint Delafield", "Alex Brush", "Segoe Script", cursive;
-  font-size: 3.2rem;
-  line-height: 1;
-  color: #22313f;
+  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
+  font-size: clamp(2.1rem, 3.2vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #1f2d3a;
+  padding-right: 6px;
+  transform: rotate(-1.5deg);
+  transform-origin: right center;
 }
 .founder-title {
   display: block;
@@ -3209,6 +3213,10 @@ html.ht-banner-on {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--primary);
+}
+.founder-title { margin-top: 10px; }
+@media (max-width: 768px) {
+  .founder-name { transform-origin: left center; }
 }
 .founder-creds {
   display: block;
