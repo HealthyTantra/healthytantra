@@ -3577,3 +3577,129 @@ html.ht-banner-on {
   color: var(--primary);
   margin-bottom: 2px;
 }
+
+/* Healthy Tantra - Vijaysar Research Section */
+
+.ht-research-section {
+  width: 100%;
+  margin: 34px 0;
+}
+
+.ht-research-card {
+  background: #f5f8fa;
+  border: 1px solid #e2e9ed;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.ht-research-label {
+  color: #4c6e81;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  margin-bottom: 10px;
+}
+
+.ht-research-card h2 {
+  color: #243746;
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+
+.ht-research-intro {
+  color: #52616b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+.ht-research-publication {
+  background: #ffffff;
+  border: 1px solid #e5ebef;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.ht-research-type {
+  display: inline-block;
+  color: #4c6e81;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ht-research-publication h3 {
+  color: #263b49;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0 0 9px;
+}
+
+.ht-research-journal {
+  color: #78858d;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+
+.ht-research-summary {
+  color: #52616b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.ht-research-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #4c6e81;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #4c6e81;
+}
+
+.ht-research-link:hover {
+  color: #2f5369;
+}
+
+.ht-research-disclaimer {
+  border-top: 1px solid #e8edf0;
+  margin-top: 17px;
+  padding-top: 13px;
+  color: #78858d;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.ht-research-disclaimer strong {
+  color: #52616b;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .ht-research-section {
+    margin: 25px 0;
+  }
+
+  .ht-research-card {
+    padding: 17px;
+    border-radius: 11px;
+  }
+
+  .ht-research-card h2 {
+    font-size: 21px;
+  }
+
+  .ht-research-publication {
+    padding: 16px;
+  }
+
+  .ht-research-publication h3 {
+    font-size: 15px;
+  }
+}
