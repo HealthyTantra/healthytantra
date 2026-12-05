@@ -3703,3 +3703,11 @@ html.ht-banner-on {
     font-size: 15px;
   }
 }
+.founder-quote-by {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+}
