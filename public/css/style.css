@@ -3711,3 +3711,22 @@ html.ht-banner-on {
   letter-spacing: 0.04em;
   color: var(--primary);
 }
+.founder-quote {
+  margin: 0 0 20px;
+  padding-left: 16px;
+  border-left: 3px solid #F1C879;
+}
+.founder-quote-hi {
+  display: block;
+  font-size: clamp(20px, 2.6vw, 26px);
+  font-weight: 600;
+  line-height: 1.4;
+  color: #22313f;
+}
+.founder-quote-en {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  font-style: italic;
+  color: #5f6672;
+}
