@@ -3739,3 +3739,75 @@ html.ht-banner-on {
     margin: 0 10px;
     vertical-align: middle;
   }
+
+/* Healthy Tantra - Vijaysar Product Video */
+
+.ht-video-section {
+  margin: 35px 0;
+  width: 100%;
+}
+
+.ht-video-content {
+  text-align: center;
+}
+
+.ht-video-label {
+  display: inline-block;
+  color: #4c6e81;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.ht-video-content h2 {
+  color: #243746;
+  font-size: 24px;
+  margin: 0 0 9px;
+}
+
+.ht-video-content > p {
+  color: #52616b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 auto 18px;
+  max-width: 550px;
+}
+
+.ht-video-wrapper {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #edf1f3;
+}
+
+.ht-video-wrapper video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.ht-video-content .ht-video-note {
+  font-size: 11px;
+  color: #78858d;
+  margin-top: 12px;
+  max-width: 650px;
+}
+
+@media (max-width: 600px) {
+  .ht-video-section {
+    margin: 25px 0;
+  }
+
+  .ht-video-content h2 {
+    font-size: 21px;
+  }
+
+  .ht-video-wrapper {
+    border-radius: 10px;
+  }
+}
