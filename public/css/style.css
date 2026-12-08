@@ -3357,7 +3357,7 @@ html.ht-banner-on {
 /* Hero */
 .vj-hero{background:var(--vj-bg);padding:40px 0 56px}
 .vj-hero-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
-.vj-photo img{display:block;width:100%;height:auto;border-radius:20px 20px 120px 20px;background:#e9dfd3}
+.vj-photo img{display:block;width:100%;height:auto;border-radius:20px 20px 80px 20px;background:#e9dfd3}
 .vj-kicker{margin:0 0 10px;font-weight:600;color:var(--vj-green)}
 .vj-hero h1{font-size:clamp(2rem,5vw,3.1rem);margin:0 0 14px}
 .vj-lead{font-size:1.1rem;line-height:1.6;color:var(--vj-muted);max-width:52ch;margin:0 0 20px}

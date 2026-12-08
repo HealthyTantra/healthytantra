@@ -1,0 +1,50 @@
+/* Products hub and accessories pages. Append to css/style.css. All classes prefixed pr- */
+:root{--pr-brand:#4c6e81;--pr-dark:#2f4756;--pr-tint:#eaf0f3;--pr-ink:#1b2a33;--pr-muted:#56656e;--pr-line:#d6e0e5;--pr-leaf:#3f7d5a}
+.pr-hero{background:var(--pr-tint);padding:48px 0 52px;color:var(--pr-ink)}
+.pr-hero h1{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;color:var(--pr-dark);margin:0 0 16px;max-width:20ch;letter-spacing:-.01em}
+.pr-kicker{margin:0 0 10px;font-weight:600;color:var(--pr-brand)}
+.pr-lead{font-size:1.12rem;line-height:1.65;color:var(--pr-muted);max-width:56ch;margin:0 0 24px}
+.pr-hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.pr-ghost{font-weight:600;color:var(--pr-dark);padding:12px 6px;border-bottom:2px solid var(--pr-brand);text-decoration:none}
+.pr-crumb{font-size:.9rem;color:var(--pr-muted);margin-bottom:14px}
+.pr-crumb a{color:var(--pr-brand)}
+.pr-cats,.pr-why,.pr-steps,.pr-grid{padding-top:48px;padding-bottom:8px;color:var(--pr-ink)}
+.pr-cats{display:grid;gap:18px;grid-template-columns:1fr}
+.pr-cat{position:relative;display:flex;flex-direction:column;gap:8px;padding:28px 26px;background:#fff;border:1px solid var(--pr-line);border-radius:18px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.pr-cat:hover,.pr-cat:focus-visible{transform:translateY(-3px);box-shadow:0 14px 30px rgba(47,71,86,.12);border-color:var(--pr-brand)}
+.pr-cat:focus-visible{outline:3px solid var(--pr-brand);outline-offset:3px}
+.pr-cat svg{width:44px;height:44px;fill:none;stroke:var(--pr-brand);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.pr-cat h2{font-size:1.35rem;margin:0;color:var(--pr-dark)}
+.pr-cat p{margin:0;line-height:1.6;color:var(--pr-muted)}
+.pr-cat>span,.pr-more{margin-top:8px;font-weight:600;color:var(--pr-brand)}
+.pr-cat>span:after,.pr-more:after{content:" \2192"}
+.pr-cat-new{background:var(--pr-dark);border-color:var(--pr-dark)}
+.pr-cat-new h2{color:#fff}.pr-cat-new p{color:#d7e3e9}.pr-cat-new svg{stroke:#fff}.pr-cat-new>span{color:#fff}
+.pr-badge{display:inline-block;font-style:normal;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--pr-leaf);color:#fff;padding:4px 10px;border-radius:999px}
+.pr-cat .pr-badge{position:absolute;top:18px;right:18px}
+.pr-why h2,.pr-steps h2{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--pr-dark);margin:0 0 20px}
+.pr-why-grid{display:grid;gap:22px;grid-template-columns:1fr}
+.pr-why-grid>div{border-top:3px solid var(--pr-brand);padding-top:14px}
+.pr-why-grid h3{margin:0 0 6px;font-size:1.1rem}
+.pr-why-grid p{margin:0;line-height:1.6;color:var(--pr-muted)}
+.pr-steps ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.pr-steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start}
+.pr-steps li:before{content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--pr-brand);color:#fff;display:grid;place-items:center;font-weight:700}
+.pr-steps li span{color:var(--pr-muted)}
+.pr-fine{margin:22px 0 0;font-size:.86rem;line-height:1.6;color:var(--pr-muted);max-width:86ch}
+.pr-grid{display:grid;gap:20px;grid-template-columns:1fr}
+.pr-prod{display:flex;flex-direction:column;background:#fff;border:1px solid var(--pr-line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+a.pr-prod:hover,a.pr-prod:focus-visible{box-shadow:0 14px 30px rgba(47,71,86,.12);transform:translateY(-3px)}
+a.pr-prod:focus-visible{outline:3px solid var(--pr-brand);outline-offset:3px}
+.pr-prod-img img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#eee6dc}
+.pr-prod-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}
+.pr-prod-body h2{font-size:1.25rem;margin:0;color:var(--pr-dark)}
+.pr-prod-body p{margin:0;line-height:1.6;color:var(--pr-muted)}
+.pr-price strong{font-size:1.5rem;color:var(--pr-ink)}.pr-price s{color:var(--pr-muted);margin-left:6px}
+.pr-soon{justify-content:center;background:var(--pr-tint);border-style:dashed}
+@media (min-width:760px){
+  .pr-cats,.pr-why-grid{grid-template-columns:repeat(3,1fr)}
+  .pr-grid{grid-template-columns:repeat(2,1fr)}
+  .pr-steps ol{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.pr-cat,.pr-prod{transition:none}}
