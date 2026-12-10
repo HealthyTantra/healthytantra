@@ -3197,24 +3197,25 @@ html.ht-banner-on {
 .founder-name {
   display: block;
   font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
-  font-size: clamp(2.1rem, 3.2vw, 2.6rem);
+  font-size: clamp(1.7rem, 2.4vw, 2rem);
   font-weight: 400;
-  line-height: 1.15;
-  color: #1f2d3a;
-  padding-right: 6px;
-  transform: rotate(-1.5deg);
+  line-height: 1.2;
+  color: #22313f;
+  padding-right: 4px;
+  transform: rotate(-1deg);
   transform-origin: right center;
 }
 .founder-title {
-  display: block;
-  margin-top: 6px;
+  display: inline-block;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(34,49,63,0.25);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--primary);
 }
-.founder-title { margin-top: 10px; }
 @media (max-width: 768px) {
   .founder-name { transform-origin: left center; }
 }
@@ -3489,12 +3490,12 @@ html.ht-banner-on {
 .founder-regards {
   display: block;
   font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   line-height: 1;
   color: var(--primary);
-  margin-bottom: 2px;
+  opacity: 0.85;
+  margin-bottom: 4px;
 }
-
 .founder-quote-by {
   display: block;
   margin-top: 8px;
