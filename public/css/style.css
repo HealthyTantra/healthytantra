@@ -3193,38 +3193,6 @@ html.ht-banner-on {
   letter-spacing: -0.01em;
   color: #2f4a5a;
 }
-.founder-sign { text-align: right; }
-.founder-name {
-  display: block;
-  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
-  font-size: clamp(1.7rem, 2.4vw, 2rem);
-  font-weight: 400;
-  line-height: 1.2;
-  color: #22313f;
-  padding-right: 4px;
-  transform: rotate(-1deg);
-  transform-origin: right center;
-}
-.founder-title {
-  display: inline-block;
-  margin-top: 8px;
-  padding-top: 8px;
-  border-top: 1px solid rgba(34,49,63,0.25);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--primary);
-}
-@media (max-width: 768px) {
-  .founder-name { transform-origin: left center; }
-}
-.founder-creds {
-  display: block;
-  margin-top: 4px;
-  font-size: 0.9rem;
-  color: var(--muted);
-}
 
 @media (max-width: 768px) {
   .founder-card { padding: 30px 20px 26px; border-radius: 22px; }
@@ -3349,7 +3317,7 @@ html.ht-banner-on {
   .about-tiles.two { grid-template-columns: 1fr; }
 }
 
-@media (prefers-reduced-motion:reduce){.vj-water{transition:none}}
+
 /* founder promise line */
 .founder-card .founder-promise {
   margin: 22px 0 0;
@@ -3487,15 +3455,8 @@ html.ht-banner-on {
   max-width: 22px;
   flex: 0 0 22px;
 }
-.founder-regards {
-  display: block;
-  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
-  font-size: 1.25rem;
-  line-height: 1;
-  color: var(--primary);
-  opacity: 0.85;
-  margin-bottom: 4px;
-}
+
+
 .founder-quote-by {
   display: block;
   margin-top: 8px;
@@ -3533,3 +3494,157 @@ html.ht-banner-on {
     vertical-align: middle;
   }
   .category-section .more-link{color:var(--primary);font-weight:600;text-decoration:none}
+  /* ===== Founder sign-off (final) ===== */
+.founder-sign { text-align: right; }
+
+.founder-thought {
+  display: block;
+  max-width: 300px;
+  margin: 0 0 14px auto;
+  font-size: 14.5px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #4b5563;
+}
+.founder-regards {
+  display: block;
+  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--primary);
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+.founder-heart {
+  display: inline-block;
+  vertical-align: -1px;
+  margin-left: 4px;
+  color: #c9605a;
+}
+.founder-name {
+  display: block;
+  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
+  font-size: clamp(1.7rem, 2.4vw, 2rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: #22313f;
+  padding-right: 4px;
+  transform: rotate(-1deg);
+  transform-origin: right center;
+}
+.founder-title {
+  display: inline-block;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(34,49,63,0.25);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.founder-creds {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+@media (max-width: 768px) {
+  .founder-sign { text-align: left; }
+  .founder-thought { margin-left: 0; }
+  .founder-name { transform-origin: left center; }
+}
+
+/* ===== Emergency note buttons ===== */
+.notice-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.notice-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(217,130,43,0.45);
+  background: #ffffff;
+  color: #8a4f12;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.notice-btn-primary { background: #D9822B; border-color: #D9822B; color: #ffffff; }
+/* ===== Founder sign-off (final) ===== */
+.founder-sign { text-align: right; }
+
+.founder-thought {
+  display: block;
+  max-width: 300px;
+  margin: 0 0 14px auto;
+  font-size: 14.5px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #4b5563;
+}
+.founder-regards {
+  display: block;
+  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--primary);
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+.founder-heart {
+  display: inline-block;
+  vertical-align: -1px;
+  margin-left: 4px;
+  color: #c9605a;
+}
+.founder-name {
+  display: block;
+  font-family: "Alex Brush", "Allura", "Segoe Script", cursive;
+  font-size: clamp(1.7rem, 2.4vw, 2rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: #22313f;
+  padding-right: 4px;
+  transform: rotate(-1deg);
+  transform-origin: right center;
+}
+.founder-title {
+  display: inline-block;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(34,49,63,0.25);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.founder-creds {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+@media (max-width: 768px) {
+  .founder-sign { text-align: left; }
+  .founder-thought { margin-left: 0; }
+  .founder-name { transform-origin: left center; }
+}
+
+/* ===== Emergency note buttons ===== */
+.notice-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.notice-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(217,130,43,0.45);
+  background: #ffffff;
+  color: #8a4f12;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.notice-btn-primary { background: #D9822B; border-color: #D9822B; color: #ffffff; }
