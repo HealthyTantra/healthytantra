@@ -23,10 +23,10 @@
 .vj-note{margin:14px 0 0;font-size:.92rem;color:var(--vj-muted);max-width:52ch}
 
 /* Overnight ritual: the memorable moment. CSS only, no script. */
-.vj-ritual{background:var(--vj-wood);color:#f6ece3;padding:64px 0;--vj-water:#d9ebef}
+.vj-ritual{background:var(--vj-wood);color:#f6ece3;padding:64px 0;--vj-water:#e8f1f5}
 .vj-ritual h2{color:#fff}
-.vj-ritual:has(#vj-t2:checked){--vj-water:#e6b765}
-.vj-ritual:has(#vj-t3:checked){--vj-water:#a24f24}
+.vj-ritual:has(#vj-t2:checked){--vj-water:#a8cde6}
+.vj-ritual:has(#vj-t3:checked){--vj-water:#3d84c6}
 .vj-ritual-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
 .vj-sub{margin:0 0 20px;color:#e5d3c4;max-width:46ch}
 .vj-seg{display:inline-flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px;margin-bottom:22px}
